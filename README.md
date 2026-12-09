@@ -468,6 +468,7 @@ This repository is curated as a map, not just a shelf: use the routes below to j
 | Tool | Language | Platform | Description |
 | --- | --- | --- | --- |
 | [AI or Not](https://aiornot.com) | - | Web | AI detection service |
+| [AIGCLens](https://aigclens.cn/) | - | Web | Chinese and English AI text detection with passage highlights and PDF reports for PDF or Word uploads. Reports have online summary verification. Free daily allowances. |
 | [EyeSift](https://www.eyesift.com/) | - | Web | Free online AI text/image/video/audio detector with detailed per-model benchmarks |
 | [Hive AI Detection](https://hive.ai/detection) | - | Web/API | Video and image detection |
 | [Hive Moderation](https://thehive.ai/demos/ai-generated-content-detection) | - | Web | Website |

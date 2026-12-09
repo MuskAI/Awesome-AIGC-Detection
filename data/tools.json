@@ -151,5 +151,14 @@
     "language": "-",
     "platform": "Web",
     "description": "Website"
+  },
+  {
+    "id": "aigclens",
+    "name": "AIGCLens",
+    "category": "Online Detection Tools",
+    "url": "https://aigclens.cn/",
+    "language": "-",
+    "platform": "Web",
+    "description": "Chinese and English AI text detection with passage highlights and PDF reports for PDF or Word uploads. Reports have online summary verification. Free daily allowances."
   }
 ]
