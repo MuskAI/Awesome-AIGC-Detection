@@ -151,5 +151,14 @@
     "language": "-",
     "platform": "Web",
     "description": "Website"
+  },
+  {
+    "id": "gptone",
+    "name": "GPTOne",
+    "category": "Online Detection Tools",
+    "url": "https://gptone.me/image-scan",
+    "language": "-",
+    "platform": "Web",
+    "description": "AI image detection with C2PA check and region heatmap, plus AI text detection"
   }
 ]
