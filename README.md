@@ -469,6 +469,7 @@ This repository is curated as a map, not just a shelf: use the routes below to j
 | --- | --- | --- | --- |
 | [AI or Not](https://aiornot.com) | - | Web | AI detection service |
 | [EyeSift](https://www.eyesift.com/) | - | Web | Free online AI text/image/video/audio detector with detailed per-model benchmarks |
+| [GPTOne](https://gptone.me/image-scan) | - | Web | AI image detection with C2PA check and region heatmap, plus AI text detection |
 | [Hive AI Detection](https://hive.ai/detection) | - | Web/API | Video and image detection |
 | [Hive Moderation](https://thehive.ai/demos/ai-generated-content-detection) | - | Web | Website |
 | [Illuminarty](https://app.illuminarty.ai/) | - | Web | Website |
