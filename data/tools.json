@@ -151,5 +151,14 @@
     "language": "-",
     "platform": "Web",
     "description": "Website"
+  },
+  {
+    "id": "inksonar-local",
+    "name": "InkSonar Local (mmBERT-small MIT)",
+    "category": "Libraries & SDKs",
+    "url": "https://github.com/Lavande/inksonar-local",
+    "language": "Python",
+    "platform": "CLI / ONNX",
+    "description": "MIT open-weight offline AI text detector CLI for PDF/DOCX/TXT (EN/ES/PT/ZH) using 135.5 MB INT8 ONNX & 51.7 MB browser Web Q4"
   }
 ]

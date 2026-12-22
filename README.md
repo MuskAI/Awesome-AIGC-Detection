@@ -462,6 +462,7 @@ This repository is curated as a map, not just a shelf: use the routes below to j
 | [DeepFake-Official](https://github.com/ondyari/FaceForensics) | Python | - | Face swapping detection resources |
 | [FaceForensics](https://github.com/ondyari/FaceForensics) | Python | - | Face manipulation detection dataset and tooling |
 | [FakerLab](https://github.com/FakerLab) | Python | - | AIGC detection benchmark |
+| [InkSonar Local (mmBERT-small MIT)](https://github.com/Lavande/inksonar-local) | Python | CLI / ONNX | MIT open-weight offline AI text detector CLI for PDF/DOCX/TXT (EN/ES/PT/ZH) using 135.5 MB INT8 ONNX & 51.7 MB browser Web Q4 |
 
 ### Online Detection Tools
 
